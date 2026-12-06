@@ -16,8 +16,8 @@ class Article < ApplicationRecord
     end
   end
 
-  def as_indexed_json(options={})
-    self.as_json(
+  def as_indexed_json(_options = {})
+    as_json(
       only: [:title, :content]
     )
   end

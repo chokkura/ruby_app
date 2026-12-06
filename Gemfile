@@ -10,7 +10,7 @@ gem 'bootsnap', require: false
 gem 'devise'
 gem 'jbuilder'
 gem 'puma', '>= 6.0'
-gem 'rails', '~> 8.0.0'
+gem 'rails', '~> 8.1.0'
 gem 'ruby-openai'
 gem 'sqlite3', '~> 2.1'
 gem 'stimulus-rails'
